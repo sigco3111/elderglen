@@ -39,43 +39,43 @@ export function onBridge(x, z) {
   return Math.abs(x - BRIDGE.x) < BRIDGE.halfWidth && Math.abs(z - BRIDGE.z) < BRIDGE.halfLen;
 }
 
-// --- Points of interest ---------------------------------------------------------
+// --- 관심 장소 (Points of interest) -------------------------------------------------
 export const POIS = [
   {
-    id: 'meadow-stone', title: 'The Waystone', pos: new THREE.Vector3(14, 0, 168),
-    text: 'A single mossy monolith, older than any road. Someone carved a spiral here long ago, and the grass has never grown against it.',
+    id: 'meadow-stone', title: '이정석', pos: new THREE.Vector3(14, 0, 168),
+    text: '이끼 낀 외로운 모놀리시, 어떤 길보다도 오래되었습니다. 오래전 누군가가 여기에 소용돌이를 새겼고, 풀은 그 자리를 피해 자라지 못했습니다.',
   },
   {
-    id: 'old-bridge', title: 'The Old Bridge', pos: new THREE.Vector3(BRIDGE.x, 0, BRIDGE.z),
-    text: 'Timber gone silver with age, arched over the river’s slow argument with the stones. Whoever built it trusted the water to stay.',
+    id: 'old-bridge', title: '오래된 다리', pos: new THREE.Vector3(BRIDGE.x, 0, BRIDGE.z),
+    text: '세월의 무게로 은빛이 된 나무, 강이 바위와 다투는 곡선 위로 아치형을 그렸습니다. 이것을 지은 사람은 물이 머무를 것을 믿었나 봅니다.',
   },
   {
-    id: 'forest-heart', title: 'Heart of the Forest', pos: new THREE.Vector3(FOREST.x, 0, FOREST.z),
-    text: 'One tree the others lean away from, crowned in pale light. The birds go quiet here, out of respect or fear — it is hard to say.',
+    id: 'forest-heart', title: '숲의 심장', pos: new THREE.Vector3(FOREST.x, 0, FOREST.z),
+    text: '다른 나무들이 고개를 돌리는 한 그루의 나무, 옅은 빛의 왕관을 쓰고 있습니다. 새들은 여기서 입을 다물죠 — 존경 때문인지 두려움 때문인지 알 길이 없습니다.',
   },
   {
-    id: 'mystic-grove', title: 'The Glimmer Grove', pos: new THREE.Vector3(GROVE.x, 0, GROVE.z),
-    text: 'Mushrooms tall as fenceposts, glowing the colour of shallow sea. At night the fireflies gather as if summoned to council.',
+    id: 'mystic-grove', title: '미스틱 그로브', pos: new THREE.Vector3(GROVE.x, 0, GROVE.z),
+    text: '울타리 기둥만 한 버섯들, 얕은 바다의 색으로 빛납니다. 밤에는 반딧불이들이 한자리에 모여 모의에라도 온 듯 둘레를 감돕니다.',
   },
   {
-    id: 'lake-shrine', title: 'Lakeside Shrine', pos: new THREE.Vector3(210, 0, 50),
-    text: 'A stone gate facing the water, and a lantern someone still lights. Across the lake, a thin waterfall writes itself down the cliff.',
+    id: 'lake-shrine', title: '호숫가 사당', pos: new THREE.Vector3(210, 0, 50),
+    text: '물을 향해 서 있는 돌의 문, 그리고 누군가가 여전히 켜 놓고 있는 등불. 호수 건너편엔, 낡은 절벽 위로 가느다란 폭포가 흘려 써내려갑니다.',
   },
   {
-    id: 'overlook', title: 'The Overlook', pos: new THREE.Vector3(OVERLOOK.x, 0, OVERLOOK.z),
-    text: 'From the cairn you can see the whole glen: the river’s silver thread, the lake, the ruin on its hill. The wind up here has traveled far.',
+    id: 'overlook', title: '망루 전망대', pos: new THREE.Vector3(OVERLOOK.x, 0, OVERLOOK.z),
+    text: '돌무더기 위에서 그랑 전체가 펼쳐집니다: 강줄기의 은빛 실, 호수, 언덕 위의 폐허. 여기까지 불어오는 바람은 머나먼 곳을 거쳐 온 것입니다.',
   },
   {
-    id: 'ruins', title: 'The Sunken Ring', pos: new THREE.Vector3(RUINS.x, 0, RUINS.z),
-    text: 'Seven pillars, three still standing. Whatever was worshipped here asked for a view, not a roof. The moss keeps the old warmth in.',
+    id: 'ruins', title: '가라앉은 의례장', pos: new THREE.Vector3(RUINS.x, 0, RUINS.z),
+    text: '일곱 개의 기둥, 세 개만 아직 서 있습니다. 이곳에서 숭배되던 것은 지붕 대신 전망을 원했던 모양입니다. 이끼가 오래된 온기를 간직하고 있습니다.',
   },
   {
-    id: 'hollow-door', title: 'The Hollow Door', pos: new THREE.Vector3(DOOR.x, 0, DOOR.z),
-    text: 'A doorway with no house, no wall, no road. Walk around it and it holds an evening that isn’t yours. Nothing has ever come through. Probably.',
+    id: 'hollow-door', title: '빈 문', pos: new THREE.Vector3(DOOR.x, 0, DOOR.z),
+    text: '집도 없고, 담도 없고, 길도 없는 문. 돌아서면 그 안에는 당신 것이 아닌 다른 새벽이 들어 있습니다. 아무것도 지나간 적은 없습니다. 아마도요.',
   },
   {
-    id: 'colossus', title: 'The Sleeping Colossus', pos: new THREE.Vector3(COLOSSUS.x - 22, 0, COLOSSUS.z + 6),
-    text: 'The hill breathes. Slowly — four seasons to an exhale, the shepherds used to say. Its open hand still holds a small warm light, in case it wakes in the dark.',
+    id: 'colossus', title: '잠든 거인', pos: new THREE.Vector3(COLOSSUS.x - 22, 0, COLOSSUS.z + 6),
+    text: '언덕이 숨을 쉽니다. 느리게요 — 목자들이 일컬었듯, 한숨에 사계절이 걸린다고. 펼친 손에는 여전히 작고 따뜻한 빛이 들려 있어, 어둠 속에서 깨어나도 좋을 듯합니다.',
   },
 ];
 

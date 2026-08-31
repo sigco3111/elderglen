@@ -18,7 +18,7 @@ export class UI {
 
     if (player.isTouch) {
       $('touch-ui').classList.remove('hidden');
-      $('start-hint').textContent = 'Drag right side to look · left stick to walk';
+      $('start-hint').textContent = '오른쪽 화면을 드래그하여 둘러보기 · 왼쪽 스틱으로 걷기';
     }
 
     // --- key bindings
@@ -70,7 +70,8 @@ export class UI {
   buildCompass() {
     const strip = $('compass-strip');
     // repeated cardinal band so it can scroll seamlessly
-    const labels = ['N', '·', 'NE', '·', 'E', '·', 'SE', '·', 'S', '·', 'SW', '·', 'W', '·', 'NW', '·'];
+    // 나침반 방위 라벨 (반복되어 끊김 없이 스크롤)
+    const labels = ['북', '·', '북동', '·', '동', '·', '남동', '·', '남', '·', '남서', '·', '서', '·', '북서', '·'];
     let html = '';
     for (let r = 0; r < 3; r++) {
       for (const l of labels) {
@@ -82,7 +83,7 @@ export class UI {
   }
 
   updateCounter() {
-    $('discovery-count').textContent = `${this.discovered.size} / ${POIS.length} places`;
+    $('discovery-count').textContent = `${this.discovered.size} / ${POIS.length} 곳 발견`;
   }
 
   toggleJournal(force) {
@@ -94,7 +95,7 @@ export class UI {
       document.exitPointerLock?.();
       const entries = $('journal-entries');
       if (this.discovered.size === 0) {
-        entries.innerHTML = '<p class="empty">Nothing yet. Follow the glowing lights.</p>';
+        entries.innerHTML = '<p class="empty">아직 아무것도 없네요. 빛을 따라 걸어보세요.</p>';
       } else {
         entries.innerHTML = POIS.filter(p => this.discovered.has(p.id))
           .map(p => `<div class="entry"><h4>${p.title}</h4><p>${p.text}</p></div>`).join('');
@@ -118,7 +119,7 @@ export class UI {
     this.discovered.add(poi.id);
     if (poi.beacon) poi.beacon.discovered = true;
     this.ambience.discoveryChime();
-    this.showToast(`✦ ${poi.title}`, poi.text + ' — added to your journal.');
+    this.showToast(`✦ ${poi.title}`, poi.text + ' — 일지에 기록되었습니다.');
     this.updateCounter();
   }
 
@@ -155,7 +156,7 @@ export class UI {
     if (this.nearPoi && !this.player.paused) {
       prompt.classList.remove('hidden');
       $('interact-label').textContent = this.discovered.has(this.nearPoi.id)
-        ? `Revisit ${this.nearPoi.title}` : 'Examine';
+        ? `${this.nearPoi.title} 다시 보기` : '살펴보기';
       touchBtn.classList.remove('hidden');
     } else {
       prompt.classList.add('hidden');

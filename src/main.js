@@ -48,7 +48,7 @@ async function applyStyle(s) {
   creatures.setStyle(s);
   if (s === 'real' && !world.realistic) {
     if (!realisticLoad) {
-      ui.showToast('Gathering the real world…', 'Loading realistic scenery for the first time — give it a moment.');
+      ui.showToast('실사 풍경 모으는 중…', '처음으로 사실적인 경관을 불러옵니다 — 잠시만 기다려 주세요.');
       realisticLoad = import('./realism.js').then((m) =>
         m.buildRealistic({ scene, renderer, world, water, quality }));
     }
@@ -57,7 +57,7 @@ async function applyStyle(s) {
     } catch (err) {
       realisticLoad = null;
       console.error('[realism]', err);
-      ui.showToast('Realistic mode unavailable', 'Loading the scenery failed — staying with the polygon style.');
+      ui.showToast('사실적 모드 사용 불가', '경관을 불러오지 못했습니다 — 폴리곤 스타일로 계속합니다.');
       return;
     }
     if (style !== 'real') return; // switched back while loading
