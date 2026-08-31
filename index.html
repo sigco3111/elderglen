@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="엘더글렌 — 잔잔한 스타일라이즈드 3D 오픈 월드 탐험 게임을 브라우저에서 즐기세요." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%2200 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌲</text></svg>" />
+  <title>엘더글렌</title>
+  <script type="module" crossorigin src="./assets/index-EmdR83pT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cvcc1-x3.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div id="compass"><div id="compass-strip"></div><div id="compass-tick"></div></div>
+    <div id="discovery-count"></div>
+    <div id="interact-prompt" class="hidden"><span class="key">E</span> <span id="interact-label">살펴보기</span></div>
+    <div id="toast" class="hidden"></div>
+    <div id="start-hint">클릭하여 탐험 시작 &nbsp;·&nbsp; 소리 켜짐</div>
+    <div id="vignette"></div>
+  </div>
+
+  <!-- 일지 (Journal) -->
+  <div id="journal" class="panel hidden">
+    <h2>여행 일지</h2>
+    <p class="journal-sub">기억에 남는 장소들</p>
+    <div id="journal-entries"></div>
+    <p class="panel-hint">J 또는 Esc로 닫기</p>
+  </div>
+
+  <!-- 일시정지 / 설정 -->
+  <div id="pause" class="panel hidden">
+    <h2>엘더글렌</h2>
+    <p class="journal-sub">잔잔한 곳입니다. 천천히 즐기세요.</p>
+    <div class="settings">
+      <label>볼륨 <input id="opt-volume" type="range" min="0" max="1" step="0.05" value="0.7"></label>
+      <label>낮 길이 <select id="opt-daylen">
+        <option value="240">4분</option>
+        <option value="480" selected>8분</option>
+        <option value="960">16분</option>
+        <option value="day">항상 낮</option>
+      </select></label>
+      <label>품질 <select id="opt-quality">
+        <option value="high" selected>높음</option>
+        <option value="low">낮음</option>
+      </select></label>
+      <label>스타일 <select id="opt-style">
+        <option value="poly" selected>폴리곤</option>
+        <option value="real">사실적</option>
+      </select></label>
+    </div>
+    <div class="controls-list">
+      <div><span class="key">W A S D</span> 걷기</div>
+      <div><span class="key">Shift</span> 가벼운 달리기</div>
+      <div><span class="key">E</span> 살펴보기</div>
+      <div><span class="key">J</span> 일지</div>
+      <div><span class="key">Esc</span> 일시정지</div>
+    </div>
+    <button id="resume-btn">계속 둘러보기</button>
+  </div>
+
+  <!-- 모바일 컨트롤 -->
+  <div id="touch-ui" class="hidden">
+    <div id="joystick"><div id="joystick-knob"></div></div>
+    <button id="touch-interact" class="touch-btn hidden">E</button>
+    <button id="touch-journal" class="touch-btn">J</button>
+  </div>
+
+</body>
+</html>
