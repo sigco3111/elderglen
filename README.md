@@ -1,115 +1,136 @@
-# 🌲 Elderglen
+# 🌲 엘더글렌 (Elderglen)
 
-A calm, stylized 3D open-world exploration game that runs entirely in your browser.
-Wander a low-poly glen of meadows, forests, rivers, lakes and mountains; follow the
-trails, find the nine marked places, and fill your journal. There is no combat, no
-timer, no failure — just a quiet world with a day/night cycle, ambient creatures,
-generative music, and a few things that should not be there but are.
+> 잔잔한 스타일라이즈드 3D 오픈 월드 탐험 게임을 브라우저에서 즐기세요.
 
-**Play it:** https://ponyfizz2.github.io/elderglen/
-**Repo:** https://github.com/ponyfizz2/elderglen
+**엘더글렌** 은 낮은 다각형으로 그려진, 평화로운 계곡 한가운데를 거니는 게임입니다.  
+꽃밭, 숲, 강, 호수, 산등성이까지 — 표시된 9곳의 장소를 찾아 여행 일지를 채워 보세요.  
+전투도, 타이머도, 실패도 없습니다. 낮과 밤이 천천히 오가는 세계, 자연의 소리, 생성형 음악, 그리고 거기 있으면 안 될 것 같은 것들만 있을 뿐입니다.
 
-![Elderglen](https://ponyfizz2.github.io/elderglen/screenshot.jpg)
+**🎮 지금 플레이:** https://sigco3111.github.io/elderglen/  
+**📦 원본 저장소:** https://github.com/ponyfizz2/elderglen (MIT 라이선스)
 
-## Controls
+![el더글렌](https://sigco3111.github.io/elderglen/screenshot.jpg)
 
-| Input | Action |
+---
+
+## ✨ 이 게임의 분위기
+
+| | |
+|---|---|
+| ☁️ 하늘 위 **하늘 레비아탄** | 잔잔하게 그랑 전체를 천천히 한 바퀴 돕니다. 밤이면 측면에 점등등이 켜집니다. |
+| 🏝️ 떠도는 **부유 섬들** | 호수 위 섬에서 하늘의 폭포가 쏟아져 내립니다. |
+| 🚪 외로운 언덕의 **빈 문** | 담도 지붕도 없는 문. 돌아서면 누구 것도 아닌 새벽이 들어 있습니다. 아무것도 지나간 적 없습니다. 아마도요. |
+| 🌲 서쪽 구릉의 **잠든 거인** | 이끼 묻은 거인이 반쯤 묻혀 있습니다. 숨을 쉽니다. 펼친 손에는 작고 따뜻한 빛. |
+| 🌌 북쪽 봉우리 위로 **오로라** | 맑은 밤이면 북쪽 봉우리 위로 오로라가 펼쳐집니다. |
+
+---
+
+## 🗺️ 그랑의 9곳
+
+| 장소 | 한 줄 소개 |
 | --- | --- |
-| `W A S D` / arrows | Walk |
-| Mouse (click once for pointer lock) | Look |
-| `Shift` | Gentle sprint |
-| `E` | Examine a discovered place |
-| `J` | Journal |
-| `Esc` | Pause / settings |
-| **Mobile** | Left joystick to walk, drag right side to look, on-screen `E` / `J` buttons |
+| 🪨 **이정석** | 시작 그랑의 꽃밭 한가운데. 이끼 낀 모놀리시, 누군가가 옛날에 소용돌이를 새긴 자리. |
+| 🌉 **오래된 다리** | 강 위로 아치형으로 굽은 다리. 세월의 무게로 나무가 은빛이 되었습니다. |
+| 🌳 **숲의 심장** | 북서쪽 빽빽한 숲 한가운데. 다른 나무들이 비켜 서는 한 그루의 나무, 옅은 빛의 왕관을 쓰고. |
+| 🍄 **미스틱 그로브** | 울타리 기둥만 한 버섯들, 얕은 바다의 색으로 빛납니다. 밤이면 반딧불이 둘레를 돕니다. |
+| ⛩️ **호숫가 사당** | 돌의 문과, 아직 누구가 켜 놓는 등불. 건너편 절벽 위로 가느다란 폭포. |
+| 🗻 **망루 전망대** | 산길 위 이정표 돌무더기. 그랑 전체가 한눈에 들어옵니다. |
+| 🏛️ **가라앉은 의례장** | 언덕 위 일곱 기둥, 세 개만 서 있습니다. 옛 빛이 보라색으로 흐릅니다. |
+| 🚪 **빈 문** | 외로운 언덕 위, 어떤 집에도 붙어 있지 않은 문. |
+| 🌿 **잠든 거인** | 서쪽 구릉. 언덕이 숨을 쉽니다 — 네 계절에 한숨. |
 
-Sound starts on your first click/tap (browser autoplay rules).
+---
 
-## Setup
+## 🎮 조작
+
+| 입력 | 동작 |
+| --- | --- |
+| `W A S D` / 방향키 | 걷기 |
+| 마우스 (한 번 클릭해 포인터 락) | 둘러보기 |
+| `Shift` | 가벼운 달리기 |
+| `E` | 발견한 장소 살펴보기 |
+| `J` | 여행 일지 |
+| `Esc` | 일시정지 / 설정 |
+| **모바일** | 왼쪽 조이스틱 = 걷기, 오른쪽 드래그 = 둘러보기, 화면 우측 `E` / `J` 버튼 |
+
+소리는 첫 클릭/탭 후 켜집니다 (브라우저 자동재생 정책).
+
+---
+
+## ⚙️ 설치 & 실행
 
 ```bash
 npm install
-npm run dev        # local dev server at http://localhost:5173
-npm run build      # static production build in dist/
-npm run preview    # serve the production build locally
+npm run dev        # 로컬 개발 서버 http://localhost:5173
+npm run build      # 정적 프로덕션 빌드 → dist/
+npm run preview    # 빌드 결과 로컬 서빙
 ```
 
-Deployment is a static site — `dist/` can be hosted anywhere. This repo deploys to
-GitHub Pages via `npx gh-pages -d dist`.
+배포는 정적 사이트로 어디든 호스팅할 수 있습니다. 이 저장소는 GitHub Pages에 `npx gh-pages -d dist` 로 배포합니다.
 
-## The world
+---
 
-- **Meadow** — the starting glen: flowers, butterflies, deer, and the Waystone.
-- **Old Bridge** — arched timber crossing over the river's sine-curve channel.
-- **Forest** — dense canopy to the northwest, hiding the glowing Heart of the Forest.
-- **Glimmer Grove** — giant bioluminescent mushrooms; fireflies gather at night.
-- **Lake** — reeds, drifting fish, the Lakeside Shrine, and a waterfall on the far cliff.
-- **Mountain trail** — switchbacks up to the Overlook cairn with a view of everything.
-- **The Sunken Ring** — ruined pillar circle on a hill, glowing faintly purple.
+## 🌗 낮과 밤, 그리고 음악
 
-### The weird layer
+- **낮 길이**: 4분 / 8분 / 16분 / 항상 낮 중에서 선택할 수 있습니다 (설정 패널).
+- **반딧불이**: 어두워지면 그로브 주변과 숲 가장자리에 반딧불이가 등장합니다.
+- **궤도의 빛**: 호수 위 떠 있는 섬에서 시작되는 하늘의 폭포.
+- **생성형 음악**: 모든 소리는 Web Audio API로 실시간 합성됩니다 — 외부 오디오 파일이 없습니다.
 
-- **A sky leviathan** slowly laps the whole glen, high above the clouds. Its
-  running lights come on at night.
-- **Floating islands** drift and bob; the one over the lake pours a waterfall
-  out of the sky.
-- **The Hollow Door** — a doorframe on a lonely hill holding somebody else's
-  evening: violet dusk, ember horizon, drifting stars. Nothing has ever come
-  through. Probably.
-- **The Sleeping Colossus** — a mossy giant half-buried in the western hills.
-  It breathes. Its open hand holds a small warm light.
-- **Wisps** patrol the trails (faint by day, bright at night), an **upside-down
-  tree** rotates above the Glimmer Grove, and on clear nights an **aurora**
-  curtains the northern peaks under an oversized moon.
+---
 
-Beacons of light mark undiscovered places; they dim once you've read the journal
-entry. Mountains ring the map as a natural boundary.
+## 🖼️ 스타일 모드
 
-## Architecture
+`Esc → Style` 에서 두 가지 스타일 사이를 전환할 수 있습니다:
 
-Everything is procedural — no downloaded assets, no textures, no audio files.
+- **폴리곤 (기본)** — 가볍고 빠른, 모든 기기에 잘 어울리는 로우폴리 룩.
+- **사실적** — 폴리 헤이븐 (CC0) 텍스처와 glTF 모델을 추가로 불러옵니다. 첫 실행 시 한 번 다운로드하므로 잠시 시간이 걸릴 수 있습니다.
+
+품질 옵션으로 **높음 / 낮음** 도 함께 선택할 수 있습니다.
+
+---
+
+## 🧱 코드 구조 (src/)
 
 ```
 src/
-  noise.js      seeded simplex noise, fbm, ridged noise, hashes
-  terrain.js    one analytic height function drives the mesh, colors, trails,
-                creatures and the player ground clamp (single source of truth)
-  world.js      instanced vegetation (58k grass, ~1.8k trees, rocks, reeds,
-                flowers), POI structures, bridge, waterfall, fireflies, pollen,
-                radial collider grid
-  creatures.js  birds (circling flocks), deer (wander/graze state machine),
-                butterflies + fish (instanced swarms)
-  weird.js      the strange layer: sky leviathan, floating islands, the Hollow
-                Door, the Sleeping Colossus, trail wisps, the inverted tree
-  sky.js        procedural sky shader, sun/moon directional light, stars,
-                aurora curtains, drifting cloud clusters, day/night palettes
-  water.js      one water plane at y=0 with swell + ripple normals, fresnel sky
-                reflection and sun glint (basins are carved below water level)
-  player.js     first-person controller: smoothed look, terrain-aware movement,
-                bridge deck, soft collisions, world boundary, head bob, touch UI
-  audio.js      Web Audio ambience: wind, water-by-distance, birdsong, crickets,
-                footsteps, and a slow generative pentatonic pad
-  ui.js         compass, journal, discovery toasts, pause/settings
-  main.js       renderer bootstrap + frame loop
+├── main.js        # 부트스트랩 + 메인 루프 (renderer, scene, camera, style 전환)
+├── terrain.js     # 분석적 높이 함수, 강/호수/경로 데이터, 위치 상수
+├── world.js       # POI, 다리, 폭포, 풀/꽃/갈대/나무/바위 인스턴스, 반딧불이
+├── weird.js       # 하늘 레비아탄, 부유 섬, 빈 문, 잠든 거인, 궤도의 빛, 위아래 뒤집힌 나무
+├── creatures.js   # 새/사슴/오리/나비/물고기 (절차적 → 옵션 glTF 업그레이드)
+├── sky.js         # 절차적 하늘 + 별 + 오로라 셰이더
+├── water.js       # 절차적 호수 셰이더
+├── audio.js       # 실시간 합성 환경음 (바람/물/새소리/발자국/음악)
+├── player.js      # 1인칭 컨트롤러 (WASD + 마우스 + 모바일 조이스틱)
+├── ui.js          # HUD (나침반, 발견 카운터, 토스트, Journal, 일시정지/설정)
+├── assets.js      # 옵션 glTF 모델 로더 (없으면 절차적 스탠드인으로 동작)
+├── realism.js     # 사실적 스타일 (Poly Haven 모델/텍스처, EZ-Tree)
+├── style.css      # HUD/패널 스타일
+└── noise.js       # 심플렉스 노이즈 구현 (퍼블릭 도메인 기반)
 ```
 
-Rendering notes: `MeshLambertMaterial` with vertex colors everywhere, ACES filmic
-tone mapping, exponential fog, one shadow-casting directional light that follows
-the player, and instanced meshes with a wind-sway vertex-shader patch. The whole
-game is ~140 KB gzipped (Three.js included).
+---
 
-## Asset credits
+## 🎨 자산과 라이선스
 
-None — every mesh, color, sound and texture is generated in code at runtime.
-See [ASSETS.md](ASSETS.md).
+이 저장소는 **외부 자산 없이도 작동합니다** — 보이는 모든 것이 실행 시 절차적으로 생성됩니다.  
+사슴/새/오리 glTF 모델을 `public/models/` 에 떨어뜨려 두면 절차적 스탠드인을 glTF로 교체할 수 있습니다.
 
-## Limitations / future ideas
+사실적 스타일 모드에서 추가로 사용되는 자산은 모두 [Poly Haven](https://polyhaven.com) (CC0) 입니다. 자세한 내역은 [`ASSETS.md`](./ASSETS.md) 에 정리되어 있습니다.
 
-- Water reflections are faked (fresnel sky color + sun glint), not planar reflections.
-- Creatures don't react to the player; deer could flee, birds could land.
-- No save-game: discoveries reset on reload (localStorage would be an easy add).
-- A photo mode, more journal lore, seasonal palettes, and rain would all fit well.
+| 라이브러리 | 라이선스 | 용도 |
+| --- | --- | --- |
+| [three](https://github.com/mrdoob/three.js) | MIT | 렌더링 |
+| [@dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree) | MIT | 사실적 나무 절차 생성 |
+| [vite](https://github.com/vitejs/vite) | MIT | 빌드 도구 (개발 의존성) |
+| [gh-pages](https://github.com/tschaub/gh-pages) | MIT | 배포 (개발 의존성) |
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+## 🤝 기여와 라이선스
+
+원본 저작물: © [ponyfizz2](https://github.com/ponyfizz2) — [MIT License](./LICENSE)  
+이 포크는 한글로의 로컬라이즈이션을 포함하며, 그 외 코드는 원본과 동일합니다.
+
+원본 저장소를 포크하지 않고 별도 저장소 (`sigco3111/elderglen`) 로 미러링한 뒤 사용자 노출 텍스트만 한국어로 옮겼습니다. 로직, 셰이더, 자산 매핑은 원본 그대로입니다.
